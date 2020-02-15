@@ -1,1 +1,1 @@
-Welcome to the cosc310 wiki!
+[Setting up your local dev environment for Node.js and React](https://github.com/jgresl/cosc310/wiki/Setting-up-your-local-dev-environment-for-Node.js-and-React)
